@@ -34,3 +34,13 @@ On Linux with Node.js 22, npm, Git and unzip: `npm ci --ignore-scripts && npm te
 ## Related tools by RannyX
 
 For CI, see the [open-source agent CI MCP server](https://github.com/rxlee123/agent-ci-mcp-server) and [local developer tools](https://rxlee123.github.io/). Optional paid resources: [MCP Guard & Eval Pro Kit ($15)](https://rxlee3.gumroad.com/l/qbytca) and [5-in-1 Suite ($39)](https://rxlee3.gumroad.com/l/qklfjg). Neither is required by the extension.
+
+## RannyX tools, servers & services
+
+Try [MCP Schema Linter](https://rxlee123.github.io/tools/mcp-schema-linter.html) or browse the [full seven-tool directory](https://rxlee123.github.io/tools/) — free browser tools with no CDN dependencies.
+
+Related live Official MCP Registry / GHCR Docker servers: [agent-ci-mcp-server](https://github.com/rxlee123/agent-ci-mcp-server) (`io.github.rxlee123/agent-ci-mcp-server`, `ghcr.io/rxlee123/agent-ci-mcp-server`), [mcp-guard-mcp-server](https://github.com/rxlee123/mcp-guard-mcp-server) (`io.github.rxlee123/mcp-guard-mcp-server`, `ghcr.io/rxlee123/mcp-guard-mcp-server`), and [rag-eval-mcp-server](https://github.com/rxlee123/rag-eval-mcp-server) (`io.github.rxlee123/rag-eval-mcp-server`, `ghcr.io/rxlee123/rag-eval-mcp-server`).
+
+[RannyX Engineering Studio fixed-scope services](https://rxlee123.github.io/#services) · [MCP Guard & Eval Pro Kit ($15)](https://rxlee3.gumroad.com/l/qbytca) · [Complete 5-in-1 Suite ($39)](https://rxlee3.gumroad.com/l/qklfjg).
+
+<!-- RannyX ecosystem links -->
