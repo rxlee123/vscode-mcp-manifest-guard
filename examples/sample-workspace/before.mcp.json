@@ -1,0 +1,15 @@
+{
+  "tools": [
+    {
+      "name": "lookup",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "query": { "type": ["string", "null"] },
+          "format": { "enum": ["text", "json"] }
+        }
+      }
+    },
+    { "name": "list", "inputSchema": { "type": "object" } }
+  ]
+}

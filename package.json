@@ -1,0 +1,35 @@
+{
+  "name": "mcp-manifest-guard",
+  "displayName": "MCP Manifest Guard",
+  "description": "Check local MCP configs and tools/list JSON, and compare tool contracts with Git HEAD or another manifest.",
+  "publisher": "RannyX",
+  "version": "1.0.0",
+  "license": "MIT",
+  "repository": { "type": "git", "url": "https://github.com/rxlee123/vscode-mcp-manifest-guard.git" },
+  "engines": { "vscode": "^1.85.0" },
+  "categories": ["Linters", "Other"],
+  "keywords": ["mcp", "json", "tools", "schema", "cursor"],
+  "capabilities": {
+    "untrustedWorkspaces": { "supported": "limited", "description": "Git HEAD comparison requires a trusted workspace. Static checks stay available." },
+    "virtualWorkspaces": false
+  },
+  "activationEvents": ["onLanguage:json", "onLanguage:jsonc"],
+  "main": "./dist/extension.js",
+  "contributes": {
+    "commands": [
+      { "command": "mcpGuard.compareHead", "title": "MCP Guard: Compare Manifest Against Git HEAD" },
+      { "command": "mcpGuard.compareFiles", "title": "MCP Guard: Compare Two MCP Manifests" }
+    ]
+  },
+  "files": ["LICENSE", "README.md", "dist/extension.js", "THIRD_PARTY_NOTICES.txt", "examples/sample-workspace/**"],
+  "scripts": {
+    "build": "esbuild src/extension.js --bundle --platform=node --main-fields=module,main --target=node18 --external:vscode --outfile=dist/extension.js",
+    "package": "npm run build && vsce package --no-dependencies",
+    "test": "npm run package && node --test test/*.test.js"
+  },
+  "devDependencies": {
+    "@vscode/vsce": "4.1.1",
+    "esbuild": "0.28.2",
+    "jsonc-parser": "3.3.1"
+  }
+}

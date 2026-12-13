@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "example": { "command": "npx", "args": ["-y", "example-server@latest"] },
+    "missing": {}
+  },
+  "tools": [
+    { "name": "lookup", "inputSchema": { "type": "string" } },
+    { "name": "lookup" },
+    { "name": "list", "inputSchema": { "type": "object", "required": ["limit"] } }
+  ]
+}
