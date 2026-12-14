@@ -6,6 +6,9 @@
   "version": "1.0.0",
   "license": "MIT",
   "repository": { "type": "git", "url": "https://github.com/rxlee123/vscode-mcp-manifest-guard.git" },
+  "homepage": "https://rxlee123.github.io/tools/mcp-schema-linter.html",
+  "bugs": { "url": "https://github.com/rxlee123/vscode-mcp-manifest-guard/issues" },
+  "icon": "assets/icon-128.png",
   "engines": { "vscode": "^1.85.0" },
   "categories": ["Linters", "Other"],
   "keywords": ["mcp", "json", "tools", "schema", "cursor"],
@@ -21,7 +24,7 @@
       { "command": "mcpGuard.compareFiles", "title": "MCP Guard: Compare Two MCP Manifests" }
     ]
   },
-  "files": ["LICENSE", "README.md", "dist/extension.js", "THIRD_PARTY_NOTICES.txt", "examples/sample-workspace/**"],
+  "files": ["LICENSE", "README.md", "assets/icon-128.png", "dist/extension.js", "THIRD_PARTY_NOTICES.txt", "examples/sample-workspace/**"],
   "scripts": {
     "build": "esbuild src/extension.js --bundle --platform=node --main-fields=module,main --target=node18 --external:vscode --outfile=dist/extension.js",
     "package": "npm run build && vsce package --no-dependencies",

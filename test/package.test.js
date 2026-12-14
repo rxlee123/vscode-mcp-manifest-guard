@@ -11,7 +11,13 @@ test('archive contains extension metadata and no development payload', () => {
   assert.match(files,/extension.vsixmanifest/);
   assert.match(files,/extension\/examples\/sample-workspace\/buggy.mcp.json/);
   assert.doesNotMatch(files,/node_modules|\.git\/|\/test\/|\/src\//);
-  assert.equal(JSON.parse(extract('package.json')).main,'./dist/extension.js');
+  const manifest = JSON.parse(extract('package.json'));
+  assert.equal(manifest.main,'./dist/extension.js');
+  assert.equal(manifest.homepage,'https://rxlee123.github.io/tools/mcp-schema-linter.html');
+  assert.equal(manifest.bugs.url,'https://github.com/rxlee123/vscode-mcp-manifest-guard/issues');
+  assert.equal(manifest.icon,'assets/icon-128.png');
+  const icon = execFileSync('unzip',['-p',vsix,`extension/${manifest.icon}`]);
+  assert.deepEqual(icon,fs.readFileSync(manifest.icon));
   assert.equal(extract('dist/extension.js'),fs.readFileSync('dist/extension.js','utf8'));
 });
 
