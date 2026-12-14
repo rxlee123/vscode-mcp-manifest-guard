@@ -35,6 +35,8 @@ On Linux with Node.js 22, npm, Git and unzip: `npm ci --ignore-scripts && npm te
 
 For CI, see the [open-source agent CI MCP server](https://github.com/rxlee123/agent-ci-mcp-server) and [local developer tools](https://rxlee123.github.io/). Optional paid resources: [MCP Guard & Eval Pro Kit ($15)](https://rxlee3.gumroad.com/l/qbytca) and [5-in-1 Suite ($39)](https://rxlee3.gumroad.com/l/qklfjg). Neither is required by the extension.
 
+The [7-in-1 All-Access Suite ($49)](https://rxlee3.gumroad.com/l/memccg) saves $80 compared with buying all seven kits separately.
+
 For a quick browser-based check, try the free [MCP Manifest Validator](https://rxlee123.github.io/tools/mcp-manifest-validator.html) alongside the local extension.
 
 ## RannyX tools, servers & services
