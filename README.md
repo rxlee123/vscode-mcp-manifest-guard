@@ -39,6 +39,8 @@ The [7-in-1 All-Access Suite ($49)](https://rxlee3.gumroad.com/l/memccg) saves $
 
 For a quick browser-based check, try the free [MCP Manifest Validator](https://rxlee123.github.io/tools/mcp-manifest-validator.html) alongside the local extension.
 
+For a review beyond manifest syntax, try the [MCP Server Security & Threat-Model Readiness Auditor](https://rxlee123.github.io/tools/mcp-security-auditor.html).
+
 ## RannyX tools, servers & services
 
 Try [MCP Schema Linter](https://rxlee123.github.io/tools/mcp-schema-linter.html) or browse the [full seven-tool directory](https://rxlee123.github.io/tools/) — free browser tools with no CDN dependencies.
