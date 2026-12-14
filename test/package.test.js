@@ -3,7 +3,8 @@ const assert = require('node:assert/strict');
 const fs = require('node:fs');
 const { execFileSync } = require('node:child_process');
 const vm = require('node:vm');
-const vsix = 'mcp-manifest-guard-1.0.0.vsix';
+const { name, version } = require('../package.json');
+const vsix = `${name}-${version}.vsix`;
 const extract = file => execFileSync('unzip', ['-p', vsix, `extension/${file}`], { encoding:'utf8' });
 
 test('archive contains extension metadata and no development payload', () => {
@@ -12,6 +13,7 @@ test('archive contains extension metadata and no development payload', () => {
   assert.match(files,/extension\/examples\/sample-workspace\/buggy.mcp.json/);
   assert.doesNotMatch(files,/node_modules|\.git\/|\/test\/|\/src\//);
   const manifest = JSON.parse(extract('package.json'));
+  assert.equal(manifest.version, version);
   assert.equal(manifest.main,'./dist/extension.js');
   assert.equal(manifest.homepage,'https://rxlee123.github.io/tools/mcp-schema-linter.html');
   assert.equal(manifest.bugs.url,'https://github.com/rxlee123/vscode-mcp-manifest-guard/issues');

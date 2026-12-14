@@ -4,10 +4,10 @@ Check MCP configuration and tool contracts in VS Code or Cursor before another c
 
 ## Install
 
-Download `mcp-manifest-guard-1.0.0.vsix` from the [v1.0.0 release](https://github.com/rxlee123/vscode-mcp-manifest-guard/releases/tag/v1.0.0). In the download directory, run:
+Download `mcp-manifest-guard-1.0.1.vsix` from the [v1.0.1 release](https://github.com/rxlee123/vscode-mcp-manifest-guard/releases/tag/v1.0.1). In the download directory, run:
 
 ```sh
-code --install-extension ./mcp-manifest-guard-1.0.0.vsix
+code --install-extension ./mcp-manifest-guard-1.0.1.vsix
 ```
 
 Use `cursor` instead of `code` for Cursor, or select **Extensions: Install from VSIX…** in the Command Palette. Requires a desktop editor compatible with VS Code 1.85+. After download, installation and linting work offline.

@@ -3,7 +3,7 @@
   "displayName": "MCP Manifest Guard",
   "description": "Check local MCP configs and tools/list JSON, and compare tool contracts with Git HEAD or another manifest.",
   "publisher": "RannyX",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "license": "MIT",
   "repository": { "type": "git", "url": "https://github.com/rxlee123/vscode-mcp-manifest-guard.git" },
   "homepage": "https://rxlee123.github.io/tools/mcp-schema-linter.html",
